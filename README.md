@@ -1,20 +1,20 @@
-# learning-hub
+# Learning Hub
 
-A central space for programming fundamentals, computer science concepts, problem-solving practice, and study notes.
+Central workspace for programming fundamentals, computer science concepts, and problem-solving practice.
 
-## Structure
+## Programming
 
-- [`python/`](./python/README.md) — Python learning notes, exercises, and concept-wise practice.
-- [`c-programming/`](./c-programming/README.md) — C language fundamentals, syntax, control flow, functions, pointers, arrays, and strings.
-- [`cpp/`](./cpp/README.md) — C++ fundamentals, object-oriented programming, STL, and practice.
-- [`data-structures/`](./data-structures/README.md) — Implementations and notes for common data structures.
-- [`algorithms/`](./algorithms/README.md) — Algorithm concepts, implementations, and complexity notes.
-- [`problem-solving/`](./problem-solving/README.md) — Standalone coding problems, approaches, and solutions.
-- [`notes/`](./notes/README.md) — General computer science notes and learning references.
+- [C programming](./c-programming/) — imported coursework and practice repositories:
+  - [C Programming Assignment 1](./c-programming/c-programming-assignment-1/)
+  - [C Programming Part B Solutions](./c-programming/c-programming-part-b-solutions/)
 
-## Working conventions
+## Other learning areas
 
-- Keep files in the folder that best matches their subject.
-- Use clear, descriptive file and project names.
-- Add a short README to substantial projects explaining purpose, setup, and usage.
-- Never commit passwords, API keys, tokens, or private personal data.
+- [Python](./python/) — Python fundamentals and exercises.
+- [C++](./cpp/) — C++ learning and practice.
+- [Data structures](./data-structures/) — implementations and notes.
+- [Algorithms](./algorithms/) — algorithm concepts and complexity.
+- [Problem solving](./problem-solving/) — standalone coding practice.
+- [Notes](./notes/) — general computer science notes.
+
+Existing C assignments were imported while preserving their original folder structures. Original repositories remain intact as backups.
